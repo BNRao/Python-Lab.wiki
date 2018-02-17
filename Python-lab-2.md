@@ -40,7 +40,7 @@ Input:
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab2/Documentation/q31.png)
 
 Output:
-
+![](https://github.com/BNRao/Python-Lab/blob/master/Lab2/Documentation/q3o.png)
 
 Question4:
 Input:
