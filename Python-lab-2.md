@@ -19,6 +19,8 @@ Implementation :
 
 Question1:
 Input : 
+
+
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab2/Documentation/q1.png)
 
 Output : 
