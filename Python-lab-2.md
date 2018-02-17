@@ -43,4 +43,5 @@ Input:
 Output:
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab2/Documentation/q4o.jpeg)
 
+Implementation
 
