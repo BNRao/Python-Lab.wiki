@@ -46,6 +46,15 @@ Output :
 
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q3o3.png)
 
+Question 4 : 
+Input : 
+
+![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q4.png)
+
+Output : 
+
+![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q4o.png)
+
 Implementation
 
 Question 1 code snippet :
@@ -77,6 +86,15 @@ Question 3 code snippet :
 7. Top 5 bigrams were find with the help of Frequency distribution(FreqDist)
 8.Next found all sentences with the most repeated bigrams and concatenated all the sentences into summary by extracting each
 
+Question 4 code snippet : 
+
+![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q4.png)
+
+1.	Importing iris data from sklearn
+2.	Splitting the data into training and test set
+3.	Import metrics from sklearn
+4.	Took an array of 5 numbers between 1 to 50
+5.	Using KNN classifier found all the accuracy to see how it varies for each amount of k
 
 Limitations :
 
