@@ -18,9 +18,10 @@ Configurations :
 Implementation :
 Question1:
 Input : 
-
+![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q1.png)
+![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q11.png)
 Output :
-
+![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q1o.png)
 
 
 Question2:
@@ -31,6 +32,15 @@ Input :
 Output : 
 
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q2onew.png)
+
+1.	For model using the linear kernel, accuracy is 0.966666666667
+        For model using the RBF kernel, accuracy is   0.966666666667
+        For this dataset and the split for training and test set, both the kernel have similar accuracy. 
+2.	We can improve the accuracy of RBF kernel by changing the 'C' and 'gamma' parameters. For example, when I change the 'C' value to 15, I get an accuracy of 1.
+3.	A lower C value makes the decision surface smooth, while a high C aims at classifying all training examples correctly by giving the model freedom to select more samples as support vectors.
+4.	Also, I think RBF kernel is a better fit for this model as Class 2 and Class 3 of iris dataset are not linearly separable, and using a linear kernel is not ideal for this dataset.
+
+
 
 Question 3 :
 
@@ -58,6 +68,16 @@ Output :
 Implementation
 
 Question 1 code snippet :
+
+![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q1.png)
+
+![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q11.png)
+
+1.	Imported numpy , CSV, Linear discriminant analysis
+2.	Writing the date into x-axis and y-axis
+3.	Performing LDA
+4.	Prediction for positive outcome and negative outcome is done
+
 
 Question 2 code snippet :
 
