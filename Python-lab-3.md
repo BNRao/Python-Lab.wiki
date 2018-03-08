@@ -13,18 +13,23 @@ Features :
 4.	Scikit learning and sklearn datasets
 5.	Natural language processing and data processing techniques
 
-Configurations :
-      Python 3.6,Anaconda(Spyder) 
+Configurations : 
+Python 3.6,Anaconda(Spyder) 
+
 Implementation :
+
 Question1:
+
 Input : 
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q1.png)
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q11.png)
+
 Output :
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q1o.png)
 
 
 Question2:
+
 Input :
 
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q2new.png)
