@@ -24,7 +24,9 @@ Input :
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q1.png)
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q11.png)
 
-Output :
+Output : 
+
+
 ![](https://github.com/BNRao/Python-Lab/blob/master/Lab3/Documentation/q1o.png)
 
 
