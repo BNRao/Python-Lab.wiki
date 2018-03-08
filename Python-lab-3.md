@@ -122,6 +122,8 @@ Question 4 code snippet :
 3.	Import metrics from sklearn
 4.	Took an array of 5 numbers between 1 to 50
 5.	Using KNN classifier found all the accuracy to see how it varies for each amount of k
+6.      Accuracy changes only slightly for all the values between 1 to 50 of k
+7.      Here accuracy did not depend much on amount of k
 
 Limitations :
 
