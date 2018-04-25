@@ -72,14 +72,22 @@ Data helpers :
 10.	Dev summaries
 11.	Training loop for each batch
 
-CNN text :
+CNN text : 
+
 12.	A CNN for text classification used an Embedded layer, followed by a convolutional, max-pooling and softmax layer
+
 13.	Placeholders for input, output and dropout
+
 14.	Kept track of 12 regularization loss
+
 15.	Created a convolution and maxpool layer for each filter size
+
 16.	Next combined all pooled features
+
 17.	Found the scores and predictions
+
 18.	Calculated mean cross-entropy loss
+
 19.	Calculated Accuracy
 
 Accuracy differs changing the Embedded size and Filter size .
